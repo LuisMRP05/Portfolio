@@ -1,0 +1,12 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="222.775" height="408.804" viewBox="0 0 222.775 408.804" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Banda-roja">
+<path id="Vector" d="M0 218.182L222.775 0L0 408.804V218.182Z" fill="url(#paint0_linear_0_1403)"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_0_1403" x1="0" y1="408.804" x2="343.533" y2="221.597" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FF3B6C"/>
+<stop offset="0.42" stop-color="#F0003B"/>
+<stop offset="1" stop-color="#C00026"/>
+</linearGradient>
+</defs>
+</svg>
