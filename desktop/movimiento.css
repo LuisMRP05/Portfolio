@@ -1,0 +1,28 @@
+/* Original Figma Smart Animate offsets and timing. */
+@keyframes flotar{0%{translate:0 0}100%{translate:var(--dx) var(--dy)}}
+[data-node-id="90:10743"]{--dx:6px;--dy:-12px;animation:flotar 2.70s ease-in-out .01s infinite alternate;pointer-events:none}
+[data-node-id="90:10748"]{--dx:-5px;--dy:10px;animation:flotar 3.02s ease-in-out .01s infinite alternate;pointer-events:none}
+[data-node-id="90:10753"]{--dx:6px;--dy:-12px;animation:flotar 3.34s ease-in-out .01s infinite alternate;pointer-events:none}
+[data-node-id="90:10762"]{--dx:-5px;--dy:10px;animation:flotar 3.66s ease-in-out .01s infinite alternate;pointer-events:none}
+[data-node-id="90:10767"]{--dx:6px;--dy:-12px;animation:flotar 2.70s ease-in-out .01s infinite alternate;pointer-events:none}
+[data-node-id="90:10772"]{--dx:-5px;--dy:10px;animation:flotar 3.02s ease-in-out .01s infinite alternate;pointer-events:none}
+[data-node-id="90:10779"]{--dx:6px;--dy:-12px;animation:flotar 3.34s ease-in-out .01s infinite alternate;pointer-events:none}
+[data-node-id="90:10786"]{--dx:-5px;--dy:10px;animation:flotar 3.66s ease-in-out .01s infinite alternate;pointer-events:none}
+[data-node-id="90:10791"]{--dx:6px;--dy:-12px;animation:flotar 2.70s ease-in-out .01s infinite alternate;pointer-events:none}
+[data-node-id="90:10796"]{--dx:-5px;--dy:10px;animation:flotar 3.02s ease-in-out .01s infinite alternate;pointer-events:none}
+[data-node-id="90:10801"]{--dx:6px;--dy:-12px;animation:flotar 3.34s ease-in-out .01s infinite alternate;pointer-events:none}
+[data-node-id="90:10816"]{--dx:-5px;--dy:10px;animation:flotar 3.66s ease-in-out .01s infinite alternate;pointer-events:none}
+[data-node-id="90:10821"]{--dx:6px;--dy:-12px;animation:flotar 2.70s ease-in-out .01s infinite alternate;pointer-events:none}
+[data-node-id="90:10826"]{--dx:-5px;--dy:10px;animation:flotar 3.02s ease-in-out .01s infinite alternate;pointer-events:none}
+[data-node-id="90:10831"]{--dx:6px;--dy:-12px;animation:flotar 3.34s ease-in-out .01s infinite alternate;pointer-events:none}
+@media(prefers-reduced-motion:reduce){[data-component^="Figuras"]{animation:none!important}}
+#sobre-mi [data-name^="Ventana · "]{display:block;position:absolute;inset:0;pointer-events:none}
+#sobre-mi [data-name^="Ventana · "] [role="button"]{pointer-events:auto}
+#inicio [data-node-id="90:7367"],#inicio [data-node-id="90:7368"]{font-size:0;line-height:0}
+#inicio [data-node-id="90:7367"] img{width:680px;height:auto;margin:8px 0 0 5px}
+#inicio [data-node-id="90:7368"] img{width:854px;height:auto;margin:8px 0 0 5px}
+@media(max-width:1024px){#inicio [data-node-id="90:7367"]{width:79.63%}#inicio [data-node-id="90:7368"]{width:100%}#inicio [data-node-id="90:7367"] img,#inicio [data-node-id="90:7368"] img{width:100%;height:auto;margin:0 0 .7vw}}
+
+@media(min-width:1025px){
+  #inicio [data-component="FigurasInicioAroSuperior"]{left:465.689px;top:164.058px;width:635px;height:190px;transform-origin:0 0;transform:matrix(-.963463,.267841,-.267841,-.963463,0,0)}
+}

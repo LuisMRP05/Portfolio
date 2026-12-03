@@ -1,0 +1,123 @@
+/* Controles y estados compartidos por la galería, las herramientas y el contacto. */
+[data-node-id] > .section-wordmark{display:inline-block;vertical-align:middle}
+@media(max-width:1024px){
+#habilidades [data-node-id="90:7382"], #herramientas [data-node-id="90:7411"] { transform:none;translate:none;width:100%; }
+#habilidades .section-wordmark,#herramientas .section-wordmark{width:min(100%,580px);height:auto}
+#proyectos .section-wordmark{width:170px}
+#contacto [data-node-id="90:7430"] {width:60%;translate:none}
+#contacto .section-wordmark{width:100%;max-width:340px}
+.project-grid .project-link .project-cover {height:auto}
+}
+/* Geometría y tiempos medidos en las variantes de Figma. */
+.project-link { transition:left .22s ease-out, top .22s ease-out, width .22s ease-out, height .22s ease-out }
+.project-link .project-cover { width:100%; height:100% }
+.previewing .project-caption { opacity:0 }
+.project-caption { transition:opacity .22s ease-out }
+.previewing .project-link.selected-cover { z-index:3 }
+#proyectos [data-node-id="90:7491"] { inset:0; width:100%; height:100%; opacity:1; pointer-events:none }
+.project-scene { position:absolute; inset:0; overflow:hidden; opacity:0; transition:opacity .22s ease-out }
+.project-scene.active { opacity:1 }
+.project-scene img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; opacity:.34 }
+.project-scene[data-project="ac-valhalla"] img { inset:-46.76% auto auto 0; height:239.3%; object-fit:fill }
+#proyectos :is([data-node-id="90:7492"],[data-node-id="90:7526"]) { transition:opacity .22s ease-out; pointer-events:none }
+#proyectos .has-project-scene :is([data-node-id="90:7492"],[data-node-id="90:7526"]) { opacity:0 }
+@keyframes texto-flotante { to { margin-left:var(--offset-x); margin-top:-5px } }
+[data-node-id="90:10601"],[data-node-id="90:10622"],[data-node-id="90:10643"],[data-node-id="90:10665"],[data-node-id="90:10686"],[data-node-id="90:10708"],[data-node-id="90:10730"] { animation:texto-flotante var(--duracion,1.85s) ease-in-out .01s infinite alternate; --offset-x:-1px }
+[data-node-id="90:10622"],[data-node-id="90:10665"],[data-node-id="90:10708"] { --offset-x:1px }
+[data-node-id="90:10622"],[data-node-id="90:10686"] { --duracion:2.1s }
+[data-node-id="90:10643"],[data-node-id="90:10708"] { --duracion:2.35s }
+[data-component="ContactoEncendidoDelCelular"].booting [data-node-id="90:8768"] { opacity:.57; transition:opacity .14s ease-out }
+[data-component="ContactoEncendidoDelCelular"].powered [data-node-id="90:8768"] { transition:opacity .36s ease-out }
+@media(min-width:761px) and (max-width:1024px) { .collection-grid {grid-template-columns:repeat(3,minmax(0,1fr))} .art-cell:last-child:nth-child(odd){width:32%} }
+@media(prefers-reduced-motion:reduce) { .project-link,.project-caption{transition:none} #habilidades [data-node-id]{animation:none} }
+.collection-grid,.project-grid { display:none }
+.skill-sticker,[data-component$="CaseteInteractivo"] { cursor:pointer; touch-action:manipulation }
+.skill-sticker > div,[data-component$="CaseteInteractivo"] > div {
+  transition: transform .22s ease-out, filter .22s ease-out;
+}
+.skill-sticker.engaged > div,.skill-sticker:focus-visible > div {
+  transform:translateY(-8px) scale(1.045);
+}
+@media(hover:hover) {
+  .skill-sticker:hover > div { transform:translateY(-8px) scale(1.045) }
+}
+[data-component$="CaseteInteractivo"].playing > div { transform:none }
+[data-component^="Figuras"] { pointer-events:none }
+.project-link { display:block; cursor:pointer; color:inherit; text-decoration:none; overflow:visible }
+.project-link .project-cover { position:absolute; inset:0; transition:transform .22s ease-out,filter .22s ease-out }
+.project-link .project-caption { translate:none; top:225px; left:-7px; pointer-events:none }
+.project-link.selected-cover .project-cover,.project-link:focus-visible .project-cover {
+  transform:rotate(0deg);
+  filter:drop-shadow(0 10px 8px #04194138);
+}
+.gallery-detail { display:none; height:100%; padding:12px 44px; grid-template-columns:116px 1.15fr 1fr auto; align-items:center; gap:24px; color:white }
+.has-preview .gallery-detail { display:grid }
+.has-preview [data-node-id="90:7498"] { display:none }
+[data-node-id="90:7493"].has-preview { background:var(--case-color,#a40025); }
+.gallery-thumb { width:102px; height:98px; object-fit:cover; border-radius:12px }
+.gallery-identity { display:grid; gap:7px; text-align:left }
+.gallery-identity strong { font-family:'Barlow Condensed',sans-serif; font-size:40px; line-height:1; text-transform:uppercase }
+.gallery-identity span { font-size:19px; line-height:1.13 }
+.gallery-summary { font-size:22px; color:inherit; line-height:1.18; text-align:left }
+.gallery-open { border-radius:40px; padding:18px 26px; text-decoration:none; font-size:22px; font-weight:bold; color:#071533; background:white; }
+[data-node-id="90:8768"],[data-node-id="90:8769"] { transition:opacity .3s ease-out }
+[data-component="ContactoEncendidoDelCelular"]:not(.powered) { cursor:pointer }
+[data-component="ContactoEncendidoDelCelular"].powered :is([data-node-id="90:8768"],[data-node-id="90:8769"]) { opacity:0; pointer-events:none }
+[data-component="ContactoEncendidoDelCelular"] [role="button"] { cursor:pointer }
+[data-component="ContactoEncendidoDelCelular"] a { text-decoration:none; color:inherit }
+[data-component="ContactoEncendidoDelCelular"] a:focus-visible { outline:4px solid #ff2860; outline-offset:3px }
+@media(max-width:1024px) {
+  :is(#habilidades,#herramientas,#proyectos,#contacto) { height:auto!important; overflow:hidden; }
+  :is(#habilidades,#herramientas,#proyectos,#contacto) > .artboard { width:100%!important; height:auto!important; position:relative!important; zoom:1!important; transform:none!important; }
+  :is([data-node-id="90:7381"],[data-node-id="90:7394"],[data-node-id="90:7490"],[data-node-id="90:7425"]) {
+    position:relative!important; width:100%!important; height:auto!important; padding:48px max(16px,3.7vw) 38px; overflow:hidden;
+  }
+  [data-node-id="90:7381"] { background:#eeeef0 }
+  [data-node-id="90:7394"] { background:#eeeef0 }
+  .collection-grid { position:relative; z-index:2; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px 12px; align-items:center; justify-items:stretch }
+  .art-cell { min-width:0; position:relative; }
+  .art-cell:last-child:nth-child(odd) { grid-column:1/-1; width:calc(50% - 6px); justify-self:center }
+  .art-cell > [data-component] { position:absolute; left:50%; top:50%; translate:-50% -50%; scale:var(--fit,.4); transform-origin:center; }
+  #herramientas [data-node-id="90:7395"] { pointer-events:none; height:100%; overflow:hidden; width:100% }
+  #herramientas [data-node-id="90:7406"] { position:relative; width:100%; height:auto; z-index:2 }
+  #herramientas [data-node-id="90:7406"] > :not([data-node-id="90:7411"]) { display:none }
+  :is(#habilidades,#herramientas) :is([data-node-id="90:7382"],[data-node-id="90:7411"]) {
+    position:relative; left:auto; top:auto; width:100%; max-width:100%; height:auto; transform:none; translate:none; margin:0 0 30px;
+    font-size:clamp(14px,3.4vw,24px); line-height:1.1; text-align:center; white-space:normal; z-index:2;
+  }
+  :is([data-node-id="90:7382"],[data-node-id="90:7411"]) span {font-size:inherit!important}
+  :is([data-node-id="90:7382"],[data-node-id="90:7411"],[data-node-id="90:7516"],[data-node-id="90:7430"]) img { max-width:100%; height:auto; }
+  #habilidades [data-component^="Figuras"] { left:82%; top:64%; scale:.35; transform-origin:top left }
+  #herramientas [data-component^="Figuras"] { scale:.3; transform-origin:top left }
+  #herramientas [data-component*="AroSuperior"] { left:-18%; top:0 }
+  #herramientas [data-node-id="90:7422"] { display:none }
+  #proyectos [data-node-id="90:7490"] { padding-top:24px }
+  #proyectos [data-node-id="90:7492"] { width:100%; height:280px; opacity:.7 }
+  #proyectos [data-node-id="90:7515"] { width:230px; height:65px; inset:0 auto auto 0 }
+  #proyectos [data-node-id="90:7516"] { position:relative; left:auto; top:auto; font-size:15px; letter-spacing:2px; width:200px; height:auto; margin:0 0 44px; }
+  #proyectos [data-component^="Figuras"] { left:72%; top:80%; scale:.35; transform-origin:top left }
+  .project-grid { display:grid; position:relative; z-index:1; gap:22px 16px; grid-template-columns:repeat(3,minmax(0,1fr)); }
+  .project-grid .project-link { width:100%; height:auto; position:relative; left:auto; top:auto; min-width:0; }
+  .project-grid .project-link .project-cover { position:relative; width:100%; height:auto; aspect-ratio:170/204; transform:none; }
+  .project-grid .project-link .project-caption { position:relative; top:auto; left:auto; width:100%; height:auto; font-size:clamp(13px,3.2vw,17px); line-height:1.14; margin-top:9px; text-align:center; white-space:normal }
+  .project-grid .project-link.selected-cover .project-cover { transform:none }
+  #proyectos [data-node-id="90:7493"] { display:none }
+  #contacto [data-node-id="90:7425"] { padding:30px 0 0; text-align:center }
+  #contacto [data-node-id="90:7426"] { position:absolute; inset:0; width:100%; height:100%; }
+  #contacto [data-node-id="90:7427"] { width:42%; height:110px; }
+  #contacto [data-node-id="90:7430"] { position:absolute; top:14px; left:50%; transform:translateX(-50%); font-size:16px; }
+  #contacto [data-component="ContactoEncendidoDelCelular"] { position:relative; display:block; left:auto; top:auto; margin:60px auto 42px; zoom:var(--fit,.33) }
+  #contacto [data-component^="Figuras"] { scale:.22; transform-origin:top left }
+  #contacto [data-component*="AroSuperior"] { left:-22%; top:12px }
+  #contacto [data-component*="AroLateral"] { left:87%; top:16px }
+  #contacto [data-component*="AroInferior"] { left:-16%; top:52% }
+  #contacto [data-node-id="90:7436"] { display:flex; align-items:center; justify-content:center; flex-wrap:wrap; gap:10px 14px; padding:20px 16px; width:100%; height:auto; position:relative; left:auto; top:auto; }
+  #contacto [data-node-id="90:7436"] > * { position:static; font-size:14px; white-space:normal; }
+  #contacto [data-node-id="90:7436"] > [data-name="Separador"] {display:none}
+  #contacto [data-node-id="90:7437"], #contacto [data-node-id="90:7452"] { flex-basis:100%; }
+  #contacto [data-node-id="90:7448"] { position:relative; width:24px; height:24px; }
+}
+@media(prefers-reduced-motion:reduce) {
+  .project-cover,.skill-sticker > div,[data-component$="CaseteInteractivo"] > div,[data-node-id="90:8768"],[data-node-id="90:8769"] { transition:none!important }
+}
+
