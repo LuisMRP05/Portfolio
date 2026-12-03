@@ -1,0 +1,6 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="64.4534" height="190.973" viewBox="0 0 64.4534 190.973" fill="none" xmlns="http://www.w3.org/2000/svg">
+<mask id="stroke0_0_160" fill="white">
+<path d="M64.4534 95.4865C64.4534 148.222 50.025 190.973 32.2267 190.973C14.4284 190.973 0 148.222 0 95.4865C0 42.7508 14.4284 0 32.2267 0C50.025 0 64.4534 42.7508 64.4534 95.4865Z"/>
+</mask>
+<ellipse id="Globo &#194;&#183; meridiano" cx="32.2267" cy="95.4865" rx="32.2267" ry="95.4865" stroke-width="1.90973" stroke="#6390E3" mask="url(#stroke0_0_160)"/>
+</svg>

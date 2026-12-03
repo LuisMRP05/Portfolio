@@ -1,0 +1,12 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="673" height="443" viewBox="0 0 673 443" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path id="Banda diagonal roja" d="M0 324L380 0H673L233 364L0 443V324Z" fill="url(#paint0_linear_0_176)"/>
+<defs>
+<linearGradient id="paint0_linear_0_176" x1="336.5" y1="0" x2="336.5" y2="443" gradientUnits="userSpaceOnUse">
+<stop stop-color="#E80033"/>
+<stop offset="0.16" stop-color="#F2003D"/>
+<stop offset="0.58" stop-color="#F21A57" stop-opacity="0.3"/>
+<stop offset="0.85" stop-color="#F299BF" stop-opacity="0"/>
+<stop offset="1" stop-color="#F299BF" stop-opacity="0"/>
+</linearGradient>
+</defs>
+</svg>

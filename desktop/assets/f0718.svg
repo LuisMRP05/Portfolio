@@ -1,0 +1,16 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="78.7764" height="78.7764" viewBox="0 0 78.7764 78.7764" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Destello" filter="url(#filter0_d_0_167)">
+<path d="M39.3882 15.5166C40.3431 30.4761 48.3003 38.4333 63.2598 39.3882C48.3003 40.3431 40.3431 48.3003 39.3882 63.2598C38.4333 48.3003 30.4761 40.3431 15.5166 39.3882C30.4761 38.4333 38.4333 30.4761 39.3882 15.5166Z" fill="white"/>
+</g>
+<defs>
+<filter id="filter0_d_0_167" x="0" y="0" width="78.7764" height="78.7764" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset/>
+<feGaussianBlur stdDeviation="7.75828"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.917647 0 0 0 0 0.701961 0 0 0 0 1 0 0 0 0.85 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_0_167"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_0_167" result="shape"/>
+</filter>
+</defs>
+</svg>
